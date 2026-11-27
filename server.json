@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.sprites/gohighlevel",
+  "title": "GoHighLevel by Sprites",
+  "description": "GoHighLevel for marketing agents: lead ads tracked to bookings and won value.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.sprites.ai/mcp/gohighlevel",
+  "repository": {
+    "url": "https://github.com/sprites-ai/gohighlevel-mcp-server",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://mcp.sprites.ai/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sprites.ai/mcp"
+    }
+  ]
+}
