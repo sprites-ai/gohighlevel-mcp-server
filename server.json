@@ -3,7 +3,7 @@
   "name": "ai.sprites/gohighlevel",
   "title": "GoHighLevel by Sprites",
   "description": "GoHighLevel for marketing agents: lead ads tracked to bookings and won value.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/gohighlevel",
   "repository": {
     "url": "https://github.com/sprites-ai/gohighlevel-mcp-server",
@@ -22,6 +22,17 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/gohighlevel-mcp-server/releases/download/v1.1.0/gohighlevel-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "2cb067f3f5e83e061b482771d3d8232ae3357e586bfdadaef2b249f7036485ab",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
